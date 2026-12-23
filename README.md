@@ -3,7 +3,7 @@
 Kırk iştirak, tek kasa. Kurgusal bir holdingin kurumsal sitesi: ülkede ne batarsa oradan yükseliyor.
 
 ## Çalıştırma
-
+https://memleket-holding.streamlit.app/
 ```bash
 pip install -r requirements.txt
 streamlit run app.py

@@ -1,0 +1,47 @@
+/* 40 iştirak amblemi, 48x48. a: ana renk (currentColor), v: vurgu */
+(function(){const S='fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"',V='fill="none" stroke="var(--v)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"';
+const L={
+fondip:`<path ${S} d="M5 27l9-9 8 6L33 6"/><path ${V} d="M33 6v36m-7-7l7 7 7-7"/><path ${S} d="M4 42h16"/>`,
+kayyum:`<path ${S} d="M22 44V6h20v38"/><circle cx="27.500" cy="26" r="2.600" fill="currentColor"/><path ${V} d="M4 14h11M2 25h13M7 36h8"/>`,
+rozetmatik:`<path d="M24 5a19 19 0 000 38z" fill="currentColor"/><path d="M24 5a19 19 0 010 38z" fill="var(--v)" opacity=".001"/><path ${S} d="M24 7a17 17 0 010 34"/><path stroke="#fff" stroke-width="3" d="M24 3v42"/>`,
+butlansan:`<path ${S} d="M10 14A18 18 0 1124 42 18 18 0 017 29"/><path d="M4 6l3 13 12-4z" fill="currentColor"/><path ${V} d="M18 18l12 12m0-12L18 30"/>`,
+yeniden:`<path ${S} d="M12 46V8"/><path d="M6 6h30l7 7-7 7H6z" fill="currentColor"/><path d="M42 24H12l-7 7 7 7h30z" fill="var(--v)"/>`,
+deposan:`<path ${S} d="M5 4v40M43 4v40M5 20h38M5 40h38"/><circle cx="15" cy="13" r="4.500" fill="currentColor"/><circle cx="29" cy="13" r="4.500" fill="var(--v)"/><circle cx="15" cy="33" r="4.500" fill="currentColor"/><circle cx="33" cy="33" r="4.500" fill="currentColor"/>`,
+diplomatik:`<path ${S} d="M6 8h36v24H6z"/><path ${S} d="M13 16h14M13 23h8"/><circle cx="34" cy="31" r="8" fill="var(--v)"/><path d="M29 37v9l5-4 5 4v-9" fill="var(--v)"/>`,
+buzla:`<path d="M4 4h13v13H4zM31 4h13v13H31zM17 17h14v14H17zM4 31h13v13H4zM31 31h13v13H31z" fill="currentColor"/><path d="M17 4h14v13H17zM4 17h13v14H4z" fill="currentColor" opacity=".35"/><path d="M31 17h13v14H31z" fill="var(--v)"/>`,
+ucuyoruz:`<path ${S} d="M5 42C10 14 22 8 30 14s2 18 13 26"/><path ${V} d="M31 41l12 0 0-12"/><path ${S} d="M5 5h15"/>`,
+bittiler:`<path ${S} d="M4 10h40v26H4zM16 44h16"/><path ${V} d="M24 16v9"/><circle cx="24" cy="31" r="2.600" fill="var(--v)"/>`,
+trolsan:[[13,13],[35,13],[13,35],[35,35]].map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="9.500" fill="${i==3?'var(--v)':'currentColor'}"/><path d="M${p[0]-4} ${p[1]+4}h8M${p[0]-4} ${p[1]-3}h1.500M${p[0]+2.500} ${p[1]-3}h1.500" stroke="#fff" stroke-width="2.400" stroke-linecap="round"/>`).join(''),
+camsiz:`<path ${S} d="M14 44l2-16h16l2 16zM4 44h40"/><ellipse cx="24" cy="28" rx="8" ry="3" fill="currentColor"/><path d="M24 3l3 7 7.500.600-5.700 5 1.800 7.400L24 19l-6.600 4 1.800-7.400-5.700-5L21 10z" fill="var(--v)"/>`,
+affola:`<path ${S} d="M9 44V14h26v30zM4 44h40"/><path ${S} d="M13 14V6h18v8"/><path ${V} d="M20 14l5 9-6 7 7 14"/>`,
+gecmesende:`<path ${S} d="M3 34h42M12 40V10M36 40V10M3 22q8-2 9-12 12 24 24 0 1 10 9 12"/><path ${V} d="M20 43h8"/>`,
+ucmaz:`<path ${S} stroke-dasharray="5 6" d="M4 4h40v40H4z"/><path d="M24 9l4 12 12 7v4l-12-3v6l4 4v3l-8-2-8 2v-3l4-4v-6L8 32v-4l12-7z" fill="var(--v)"/>`,
+mujdesan:`<path d="M6 18h9L36 6v36L15 30H6z" fill="currentColor"/><path ${S} d="M13 31l4 12"/><path ${V} d="M42 17v14"/>`,
+randevusuz:`<path ${S} d="M5 10h38v33H5zM15 4v10M33 4v10"/><path ${V} d="M24 20v16M16 28h16"/>`,
+uzatmali:`<path ${S} d="M24 24c-4-6-8-8-12-8a8 8 0 000 16c4 0 8-2 12-8s8-8 12-8a8 8 0 010 16c-4 0-8-2-12-8z"/><path ${V} d="M14 43h20M17 5h14"/>`,
+sepetsan:`<path ${S} d="M5 22h38l-5 22H10z"/><path ${S} d="M18 30v7M30 30v7"/><path ${V} d="M24 17V4m-6 6l6-6 6 6"/>`,
+arkakapi:`<path ${S} d="M6 44V5h22v39M2 44h30"/><path d="M28 5l-13 6v33h13z" fill="currentColor"/><circle cx="39" cy="26" r="6" fill="var(--v)"/>`,
+sizinti:`<path d="M24 3c9 13 15 19 15 27a15 15 0 01-30 0C9 22 15 16 24 3z" fill="currentColor"/><circle cx="24" cy="27" r="4.500" fill="var(--v)"/><path d="M22 29h4l2 9h-8z" fill="var(--v)"/>`,
+duduk:`<path d="M4 16h25l15-5v10l-9 2a13 13 0 11-24-2H4z" fill="currentColor"/><circle cx="22" cy="27" r="5" fill="var(--v)"/>`,
+tekyon:`<circle cx="24" cy="24" r="20" fill="currentColor"/><path d="M10 20h16v-8l13 12-13 12v-8H10z" fill="var(--v)"/>`,
+kuruduk:`<path d="M7 28c0-10 7-14 17-14s17 4 17 14-7 17-17 17S7 38 7 28z" fill="currentColor"/><path d="M4 21C6 6 42 6 44 21z" fill="var(--v)"/><path d="M15 34q9 6 18 0M17 27h2M29 27h2" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/>`,
+dayi:`<path d="M24 22c-5-7-14-6-15 1-1 5-4 6-7 5 3 8 16 9 22 1 6 8 19 7 22-1-3 1-6 0-7-5-1-7-10-8-15-1z" fill="currentColor"/><path ${V} d="M12 10q5-4 9 0M27 10q5-4 9 0"/>`,
+endise:`<path ${S} d="M4 10q5-6 10 0t10 0 10 0 10 0M9 23q4-5 8 0t8 0 8 0 6 0"/><path ${V} d="M16 36q4-5 8 0t8 0"/><circle cx="24" cy="45" r="2.200" fill="var(--v)"/>`,
+sabir:`<path ${S} d="M10 4h28M10 44h28M14 4c0 14 8 14 8 20s-8 6-8 20M34 4c0 14-8 14-8 20s8 6 8 20"/><path d="M17 42c1-7 5-9 7-9s6 2 7 9z" fill="var(--v)"/>`,
+makam:`<path d="M3 30l5-13q1-3 5-3h22q4 0 5 3l5 13v10H3z" fill="currentColor"/><path d="M11 27l3-8h20l3 8z" fill="var(--v)"/><path stroke="#fff" stroke-width="3" stroke-linecap="round" d="M9 34h5M34 34h5"/>`,
+kurdele:`<path ${V} d="M2 24h44"/><circle cx="13" cy="38" r="5.500" ${S}/><circle cx="35" cy="38" r="5.500" ${S}/><path ${S} d="M16 33L33 5M32 33L15 5"/>`,
+solist:`<path d="M15 14a9 9 0 0118 0v8a9 9 0 01-18 0z" fill="currentColor"/><path ${S} d="M9 21a15 15 0 0030 0M24 36v3"/><path d="M24 40c3 3 3 7 0 7s-3-4 0-7z" fill="var(--v)"/>`,
+anketor:`<path d="M5 26h9v18H5zM34 32h9v12h-9z" fill="currentColor"/><path d="M18 6h12v38H18z" fill="var(--v)"/><path ${S} d="M3 44h42"/>`,
+hasbal:`<path ${S} d="M24 4l17 10v20L24 44 7 34V14z"/><path d="M20 13h8v10l6 11H14l6-11z" fill="var(--v)"/>`,
+depozito:`<path ${S} d="M5 22L24 6l19 16M10 20v24h28V20"/><circle cx="24" cy="29" r="4.500" fill="var(--v)"/><path d="M22 31h4l2 9h-8z" fill="var(--v)"/>`,
+iptal:`<path ${S} d="M17 37V11l20-5v26"/><circle cx="12" cy="37" r="5.500" fill="currentColor"/><circle cx="32" cy="32" r="5.500" fill="currentColor"/><path ${V} d="M4 6l40 38"/>`,
+kopuk:`<circle cx="18" cy="28" r="14" ${S}/><circle cx="36" cy="14" r="8" ${S}/><circle cx="39" cy="36" r="5" fill="var(--v)"/><path ${S} d="M11 25q2-5 7-6"/>`,
+sogan:`<path ${S} d="M24 12c14 4 18 12 16 20-2 7-9 11-16 11S10 39 8 32c-2-8 2-16 16-20z"/><path ${S} d="M24 12v31M24 14c-7 6-8 20-3 28M24 14c7 6 8 20 3 28"/><path ${V} d="M24 11V3m0 5l6-5"/>`,
+zeytinsiz:`<path ${S} d="M6 42C16 34 28 22 42 6"/><path d="M12 36C4 32 4 24 8 20c5 3 7 10 4 16zM22 27c-7-5-6-13-2-16 5 4 6 11 2 16z" fill="currentColor"/><ellipse cx="34" cy="30" rx="6" ry="8" fill="none" stroke="var(--v)" stroke-width="3.500" stroke-dasharray="4 4"/>`,
+parmak:`<path d="M15 22V8a3 3 0 016 0v11-15a3 3 0 016 0v15-12a3 3 0 016 0v16l3-4a3 3 0 015 3l-8 16a9 9 0 01-8 4h-4a9 9 0 01-9-9l-2-11a3 3 0 015-1z" fill="currentColor"/><path ${V} d="M4 46h40"/>`,
+kandirildik:`<circle cx="18" cy="18" r="13" ${S}/><path ${S} d="M13 16h1M22 16h1M14 24q4-3 8 0"/><path ${V} d="M26 38h17m-7-7l7 7-7 7"/>`,
+internetsiz:`<path ${S} opacity=".3" d="M4 18a28 28 0 0140 0"/><path ${S} opacity=".3" d="M11 27a18 18 0 0126 0"/><path ${S} d="M18 35a9 9 0 0112 0"/><circle cx="24" cy="43" r="3" fill="var(--v)"/>`
+};
+window.LOGO=id=>`<svg viewBox="0 0 48 48" aria-hidden="true">${L[id]||''}</svg>`;window.LOGOLAR=L;
+/* holding amblemi: eğri terazi */
+window.HOLDING='<svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.600" stroke-linecap="round" stroke-linejoin="round"><path d="M24 7v37M15 44h18M7 20L41 8"/><path d="M7 20L2 32h11zM41 8l-5 12h11z"/></g><path d="M2 32h11a5.500 5.500 0 01-11 0z" fill="currentColor"/><path d="M36 20h11a5.500 5.500 0 01-11 0z" fill="#D9202B"/></svg>'})();

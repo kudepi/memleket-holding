@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memleket Holding A.Ş.</title>
+<meta name="description" content="Kırk iştirak, tek kasa. Kurgusal bir holdingin hiç kurgusal olmayan ülkesi.">
+<meta name="theme-color" content="#17183B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%2317183B'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M24 10v30M15 40h18M8 22L40 11'/%3E%3C/g%3E%3Ccircle cx='40' cy='22' r='6' fill='%23D9202B'/%3E%3Ccircle cx='8' cy='32' r='6' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="atla" href="#kurumsal">İçeriğe geç</a>
+
+<header class="ust" id="ust">
+  <a class="marka" href="#acilis" aria-label="Memleket Holding ana sayfa"><span class="amblem"></span><span class="marka-ad">Memleket Holding</span></a>
+  <nav class="menu" id="menu" aria-label="Ana menü">
+    <a href="#kurumsal">Kurumsal</a><a href="#istirakler">İştirakler</a><a href="#borsa">Yatırımcı</a><a href="#yonetim">Yönetim</a><a href="#haber">Medya</a><a href="#kariyer">Kariyer</a><a href="#etik">Etik hattı</a>
+  </nav>
+  <div class="ust-sag">
+    <a class="hisse" href="#borsa" title="Memleket Holding hissesi (kurgusal)"><span>MEMHO</span><b id="hisse">0</b><i id="hisseArtis"></i></a>
+    <button class="ikon" id="araAc" aria-label="Sitede ara"><svg viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg></button>
+    <button class="ikon menu-dugme" id="menuAc" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+  </div>
+</header>
+
+<main>
+<section class="acilis" id="acilis" aria-labelledby="baslik">
+  <h1 id="baslik" aria-label="Memleket Holding"><span aria-hidden="true" id="soz1">Memleket</span><span aria-hidden="true" id="soz2">Holding</span></h1>
+  <div class="sahne"><canvas id="terazi" role="img" aria-label="Adaletin elindeki terazinin bir kefesinde ülke, öbür kefesinde holding binası var. Ülke aşağı çekildikçe holding yükseliyor."></canvas><p class="geri-not" id="geriNot" role="status"></p></div>
+  <div class="kumanda">
+    <p class="tanitim">Kırk iştirak, tek kasa. Ülkede ne batarsa biz oradan yükseliyoruz.</p>
+    <div class="ayar">
+      <label for="cek">Memleketi aşağı çekin</label>
+      <input type="range" id="cek" min="0" max="100" step="0.5" value="0" aria-describedby="pay">
+      <p class="pay" id="pay"><span>Memleketin payı <b id="payM">%50</b></span><span>Holdingin payı <b id="payH">%50</b></span></p>
+    </div>
+    <div class="kumanda-dugme"><a class="dugme" href="#istirakler">İştirakleri incele</a><a class="dugme bos" href="#belge">Zararıma ortak et</a></div>
+  </div>
+</section>
+
+<div class="bant" aria-hidden="true"><div class="bant-ic" id="bant"></div></div>
+
+<section class="kurumsal" id="kurumsal" aria-labelledby="k-b">
+  <div class="kab">
+    <div class="mektup-yan">
+      <h2 id="k-b">Başkanımızın mesajı</h2>
+      <div class="baskan" id="baskan"></div>
+      <div class="cevirici" role="group" aria-label="Mesajın dili"><button aria-pressed="true" data-dil="k">Kurumsal</button><button aria-pressed="false" data-dil="t">Türkçesi</button></div>
+    </div>
+    <div class="mektup" id="mektup" aria-live="polite"></div>
+  </div>
+  <div class="kab sayac-kab">
+    <h3>Siz bu sayfadayken</h3>
+    <div class="sayaclar" id="sayaclar"></div>
+    <p class="dip">Tutarlar 2027 bütçesinin saniyeye bölünmüş hâlidir, kurgu değildir. Kaynaklar: <a href="https://bianet.org/haber/meclis-2027-butcesini-326-oyla-kabul-etti-326500">bütçe kalemleri</a>, <a href="https://habererk.com/haber/disk-ar-butcenin-14-6-si-faizlere_366378/">vazgeçilen vergi</a>, <a href="https://artigercek.com/politika/cumhurbaskanligi-2027-butcesi-mit-ve-diyanette-rekor-yukselis-353180h">Cumhurbaşkanlığı ödeneği</a>. Hükûmet, faizin bütçedeki payının 2002'de yüzde 43,2 iken 2027'de yüzde 14,6 olduğunu hatırlatıyor.</p>
+  </div>
+</section>
+
+<section class="istirakler" id="istirakler" aria-labelledby="i-b">
+  <div class="kab bas-satir"><h2 id="i-b">Kırk iştirak, hepsi kârda</h2><p>Bir şirketin kapısını çalın. Ürününü deneyin, sizi zaten müşteri yazdık.</p></div>
+  <div class="kab"><div class="suzgec" id="sektorler" role="group" aria-label="Sektöre göre süz"></div></div>
+  <div class="duvar" id="duvar"></div>
+</section>
+
+<section class="buzla" id="buzla" aria-labelledby="b-b">
+  <div class="kab buzla-bas"><h2 id="b-b">Baktığınız yeri buzluyoruz</h2><p>Buzla'nın yeni teknolojisi gözünüzü takip eder. Haberi okumayı deneyin.</p></div>
+  <div class="gazete-kap" id="gazeteKap"><canvas id="gazete" tabindex="0" role="img" aria-label="Üzerine gelinen yeri buzlanan gazete sayfası. Metni aşağıda düz yazı olarak okuyabilirsiniz."></canvas></div>
+  <div class="kab"><details class="acik-metin"><summary>Buzlanmamış nüshayı isteyin (üç iş yılı)</summary><div id="gazeteMetin"></div></details></div>
+</section>
+
+<section class="borsa" id="borsa" aria-labelledby="bo-b">
+  <div class="kab bas-satir"><h2 id="bo-b">On yıldır hiç düşmedik</h2><p>Ülkenin başına gelen her olay hissemizi yükseltti. Grafiğin üstünde gezinin, hangi felaketten ne kazandığımızı görün.</p></div>
+  <div class="kab">
+    <div class="suzgec" id="alanlar" role="group" aria-label="Alana göre süz"></div>
+    <div class="borsa-ic">
+      <div class="grafik" id="grafik" tabindex="0" role="application" aria-label="Hisse grafiği. Sağ ve sol ok tuşlarıyla olaylar arasında gezinin."></div>
+      <article class="olay" id="olay" aria-live="polite"></article>
+    </div>
+    <p class="dip">Hisse, fiyat ve yüzdeler uydurmadır. Olaylar ve kaynakları gerçektir.</p>
+    <div class="rapor-bas"><button class="dugme" id="raporAc" aria-expanded="false" aria-controls="rapor">On yıllık faaliyet raporunu aç</button></div>
+    <div id="rapor" class="rapor" hidden></div>
+  </div>
+</section>
+
+<section class="sepet" id="sepet" aria-labelledby="s-b">
+  <div class="kab sepet-ic">
+    <div class="sepet-sol">
+      <h2 id="s-b">Enflasyonu siz düşürün</h2>
+      <p>Pahalı olanı sepetten çıkarın. Yöntem bilimseldir, bizde yıllardır çalışıyor.</p>
+      <p class="oran"><b id="oran">%0</b><span id="oranNot"></span></p>
+      <button class="dugme bos koyu" id="sepetSifir">Sepeti gerçeğe döndür</button>
+    </div>
+    <div class="sepet-sag"><div class="urunler" id="urunler"></div><p class="dip">Ürün ve ağırlıklar temsilîdir. Gerçek olan şu: Kasım 2026'da yıllık enflasyon TÜİK'e göre yüzde 30,08, bağımsız ENAG'a göre yüzde 44,57.</p></div>
+  </div>
+</section>
+
+<section class="yonetim" id="yonetim" aria-labelledby="y-b">
+  <div class="kab bas-satir"><h2 id="y-b">Yönetim kurulu</h2><p>Bir üyeye dokunun, soru sormadan cevap verir. Hepsi kurgu, hiçbiri istifa etmedi.</p></div>
+  <div class="kurul" id="kurul"></div>
+</section>
+
+<section class="haber" id="haber" aria-labelledby="h-b">
+  <div class="kab bas-satir"><h2 id="h-b">Aynı olay, iki kanalımız</h2><p>Bir olay seçin. Biri göğe çıkarır, öbürü yere batırır, reklam gelirini biz alırız.</p></div>
+  <div class="kab">
+    <div class="suzgec" id="olaySec" role="group" aria-label="Olay seçin"></div>
+    <div class="kanallar" id="kanallar"></div>
+    <p class="gercekte" id="gercekte" aria-live="polite"></p>
+  </div>
+  <div class="kab trol">
+    <div><h3>Trolsan'a bir fikir verin</h3><p>Ne yazarsanız yazın, üçüncü kat ve dördüncü kat hazır. Yazdığınız hiçbir yere gönderilmez.</p>
+      <form id="trolForm"><label for="fikir">Fikriniz</label><input id="fikir" maxlength="80" autocomplete="off" placeholder="Örneğin: Domates pahalı"><button class="dugme">Yayımla</button></form></div>
+    <div class="cevaplar" id="cevaplar" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="kariyer" id="kariyer" aria-labelledby="ka-b">
+  <div class="kab bas-satir"><h2 id="ka-b">Açık pozisyonlar</h2><p>Kapalı olanlar için dayınız bizi arasın.</p></div>
+  <div class="kab"><div class="isler" id="isler"></div></div>
+</section>
+
+<section class="etik" id="etik" aria-labelledby="e-b">
+  <div class="kab etik-ic">
+    <div class="etik-sol"><h2 id="e-b">Etik hattı</h2><p>Şikâyetinizi yazın. Sistemimiz uygunsuz kelimeleri siz yazarken düzeltir, sonunda bize teşekkür etmiş olursunuz.</p>
+      <label for="sikayet">Şikâyetiniz</label><textarea id="sikayet" rows="5" maxlength="400" placeholder="Bu rezalet, zam üstüne zam, kimse istifa etmiyor…"></textarea>
+      <div class="etik-alt"><button class="dugme beyaz" id="sikayetGonder">Gönder</button><button class="dugme bos beyaz-bos" id="ornekSikayet">Örnek şikâyet yaz</button><span id="duzelt" role="status"></span></div></div>
+    <article class="tesekkur" id="tesekkur" aria-live="polite"></article>
+  </div>
+</section>
+
+<section class="isiksiz" id="isiksiz" aria-labelledby="is-b">
+  <div class="kab">
+    <h2 id="is-b">Bu bölümde şaka yok</h2>
+    <p class="isik-giris">Holdingin mizahı burada bitiyor. Aşağıdaki her nokta bir insan.</p>
+    <div id="kayiplar"></div>
+  </div>
+</section>
+
+<section class="belge" id="belge" aria-labelledby="be-b">
+  <div class="kab belge-ic">
+    <div class="belge-sol"><h2 id="be-b">Zarara ortak olun</h2><p>Kâr dağıtmıyoruz. Zarar için adınıza bir belge hazırlayalım, duvara asarsınız, kira artışında gösterirsiniz.</p>
+      <label for="adiniz">Belgedeki ad</label><input id="adiniz" maxlength="28" autocomplete="off" placeholder="Adınız ya da rumuzunuz">
+      <fieldset class="pay-sec"><legend>Hisse sınıfı</legend><label><input type="radio" name="sinif" value="0" checked><span>Asgari ortak</span></label><label><input type="radio" name="sinif" value="1"><span>Emekli ortak</span></label><label><input type="radio" name="sinif" value="2"><span>Genç ortak</span></label></fieldset>
+      <button class="dugme" id="belgeIndir">Belgeyi indir</button></div>
+    <canvas id="belgeTuval" width="1600" height="1130" role="img" aria-label="Zarar ortaklığı belgesi önizlemesi"></canvas>
+  </div>
+</section>
+</main>
+
+<footer class="alt">
+  <div class="kab alt-ic">
+    <div class="alt-marka"><span class="amblem"></span><p>Memleket Holding A.Ş.<br>Kurumsal Yalanlama Merkezi<br>Plaza, 41. kat (asansör 7'ye kadar)</p></div>
+    <nav aria-label="Alt menü"><a href="#kurumsal">Kurumsal</a><a href="#istirakler">İştirakler</a><a href="#borsa">Yatırımcı ilişkileri</a><a href="#yonetim">Yönetim</a></nav>
+    <nav aria-label="Yasal"><button data-yasal="gizlilik">Gizlilik</button><button data-yasal="cerez">Çerezler</button><button data-yasal="kvkk">Aydınlatma metni</button><button data-yasal="kaynak">Kaynaklar ve yöntem</button></nav>
+    <p class="gercek-not">Bu site kurgusal bir hicivdir. Memleket Holding, kırk iştiraki, yönetim kurulu, hisse fiyatı ve yüzdeler uydurmadır, gerçek kişi ve şirketlerle benzerliği tesadüftür. Olay arşivindeki bilgiler kaynağıyla verilmiştir. “İddia” ve “dava sürüyor” diye işaretlenenler kesinleşmemiştir, suçu mahkemeyle kesinleşmemiş herkes masumdur. Site hiçbir partiyi, kurumu ya da kişiyi desteklemez.</p>
+  </div>
+</footer>
+
+<dialog class="sirket" id="sirket" aria-labelledby="sirketAd"></dialog>
+<dialog class="ara" id="ara" aria-label="Sitede ara"><form method="dialog"><label for="araKutu">Sitede ara</label><input id="araKutu" autocomplete="off" placeholder="Kayyum, soğan, diploma…"><button value="kapat" aria-label="Kapat" class="ikon"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></form><div class="ara-son" id="araSon"></div></dialog>
+<dialog class="yasal" id="yasal"></dialog>
+<div class="cerez" id="cerez" hidden><p><b>Çerez politikamız</b>Bu site çerez kullanmıyor. Yine de onaylamanız gerekiyor, alışkanlık olsun.</p><div><button class="dugme" id="cerezEvet">Onaylıyorum</button><button class="dugme bos" id="cerezHayir">Reddediyorum</button></div></div>
+
+<script src="js/karakter.js"></script>
+<script src="js/cizim.js"></script>
+<script src="js/sirketler.js"></script>
+<script src="js/logolar.js"></script>
+<script src="js/kurul.js"></script>
+<script src="js/olaylar.js"></script>
+<script src="js/terazi.js"></script>
+<script src="js/aletler.js"></script>
+<script src="js/bolumler.js"></script>
+<script src="js/borsa.js"></script>
+<script src="js/ana.js"></script>
+</body>
+</html>
